@@ -21,7 +21,7 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
     - name: Run Playwright Tests
-      run: node --trace-deprecation ./node_modules/@playwright/test/cli.js test
+      run: node --trace-deprecation $(which playwright) test
     - name: Publish CTRF Report
       uses: ctrf-io/github-test-reporter@v1
       if: always()
