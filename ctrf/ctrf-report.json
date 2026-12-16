@@ -1,0 +1,329 @@
+{
+  "reportFormat": "CTRF",
+  "specVersion": "0.3.0",
+  "reportId": "31671726-7fe7-4839-abd5-9bfd63e924a2",
+  "timestamp": "2026-12-16T05:53:17.899Z",
+  "generatedBy": "playwright-ctrf-json-reporter",
+  "results": {
+    "tool": {
+      "name": "playwright",
+      "version": "1.66.0"
+    },
+    "summary": {
+      "tests": 10,
+      "passed": 6,
+      "failed": 4,
+      "pending": 0,
+      "skipped": 0,
+      "other": 0,
+      "start": 1797400397943,
+      "stop": 1797400442053,
+      "duration": 44110,
+      "suites": 5
+    },
+    "tests": [
+      {
+        "testId": "f376efe52c54b1a876fd-ba7d15eef763ee86b968",
+        "executionId": "cc63090d-6b04-4552-8c47-158ece4bb0cb",
+        "attemptId": "60180b97-867c-4267-9d4c-560db59529dc",
+        "name": "authenticate Tripket user",
+        "status": "passed",
+        "duration": 7400,
+        "start": 1797400398240,
+        "stop": 1797400405640,
+        "rawStatus": "passed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\auth.setup.js",
+        "retries": 0,
+        "threadId": "worker-0",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "setup",
+          "auth.setup.js"
+        ],
+        "attachments": [],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-96eafbe8394d381d1f50",
+        "executionId": "be911fa2-ff66-4369-b9f7-cd210c7616ac",
+        "attemptId": "804248ed-2fa8-438d-b135-51117c1eb27e",
+        "name": "TC-HOME-001: Manual Booking in home page",
+        "status": "passed",
+        "duration": 7376,
+        "start": 1797400406238,
+        "stop": 1797400413614,
+        "rawStatus": "passed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-1",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-10dcc6c22a60bb9d1c21",
+        "executionId": "7aeb3999-e226-44ea-8577-a94dc832ace7",
+        "attemptId": "a9a5efe7-0f34-4bff-baba-aada3dd37e96",
+        "name": "TC-HOME-002: Popular routes in Home page",
+        "status": "passed",
+        "duration": 5654,
+        "start": 1797400406265,
+        "stop": 1797400411919,
+        "rawStatus": "passed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-2",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-db943b4cee347670f93f",
+        "executionId": "776216de-b5d2-4b2e-a65a-1780911f1b8a",
+        "attemptId": "e4afad14-d27f-428d-a80e-4cbb0dfe2699",
+        "name": "TC-HOME-003: Rebook in Recent trips in home page",
+        "status": "passed",
+        "duration": 6217,
+        "start": 1797400406250,
+        "stop": 1797400412467,
+        "rawStatus": "passed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-3",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-7bced81a1e21eaee929a",
+        "executionId": "9ff48d12-0026-4838-8d39-8fd659f73802",
+        "attemptId": "67587077-f056-468e-be02-6dfa5f6f6512",
+        "name": "TC-HOME-004: Book return trip in home page",
+        "status": "passed",
+        "duration": 5444,
+        "start": 1797400406283,
+        "stop": 1797400411727,
+        "rawStatus": "passed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-4",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-b0f6747832da443e5055",
+        "executionId": "18074716-1920-4330-9ce5-e39e2d2edd02",
+        "attemptId": "8cfd7a75-dacf-405b-ba5f-06e8cc63d661",
+        "name": "TC-SCH-001: Schedule trip Today",
+        "status": "failed",
+        "duration": 30067,
+        "start": 1797400411919,
+        "stop": 1797400441986,
+        "message": "Test timeout of 30000ms exceeded.",
+        "trace": "Test timeout of 30000ms exceeded.",
+        "rawStatus": "timedOut",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-4",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [
+          {
+            "attachmentId": "3be68e37-e8f0-4df4-91ed-31cc54ee4bb2",
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\test-results\\tests-tripket_ph-Tripket-P-c1bd8-SCH-001-Schedule-trip-Today-chromium\\error-context.md"
+          }
+        ],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-da4734dcd7aa0fdb67e4",
+        "executionId": "3943ed74-95bd-41dd-8068-8c907ace2fc0",
+        "attemptId": "55a673ad-335d-4ebc-a8ca-64b87d8422ac",
+        "name": "TC-SCH-002: Schedule trip Tomorrow",
+        "status": "failed",
+        "duration": 10791,
+        "start": 1797400412080,
+        "stop": 1797400422871,
+        "message": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/book\\?operator_id=\\d+$/\nReceived string:  \"https://tripket-ui-web.vercel.app/schedule?day=tomorrow\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 5000ms\n    14 × locator resolved to <html lang=\"en\" class=\"inter_d542793-module__-uZNGW__variable leckerli_one_4a9ea7c-module__W3ekkq__variable dm_mono_1290aeca-module__VQlL0G__variable light\">…</html>\n       - unexpected value \"https://tripket-ui-web.vercel.app/schedule?day=tomorrow\"\n",
+        "trace": "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /\\/book\\?operator_id=\\d+$/\nReceived string:  \"https://tripket-ui-web.vercel.app/schedule?day=tomorrow\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 5000ms\n    14 × locator resolved to <html lang=\"en\" class=\"inter_d542793-module__-uZNGW__variable leckerli_one_4a9ea7c-module__W3ekkq__variable dm_mono_1290aeca-module__VQlL0G__variable light\">…</html>\n       - unexpected value \"https://tripket-ui-web.vercel.app/schedule?day=tomorrow\"\n\n    at C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js:100:24",
+        "snippet": "   98 |     await page.waitForLoadState('networkidle');\n   99 |     await page.locator('button[aria-busy]').first().click();\n> 100 |     await expect(page).toHaveURL(/\\/book\\?operator_id=\\d+$/);\n      |                        ^\n  101 |   });\n  102 |\n  103 |   test('TC-TKT-001: Book a trip in Tickets page', async ({ page }) => {",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-2",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [
+          {
+            "attachmentId": "6402b95a-caf6-4823-a04a-468a81c78f4e",
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\test-results\\tests-tripket_ph-Tripket-P-72894--002-Schedule-trip-Tomorrow-chromium\\error-context.md"
+          }
+        ],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-386d6e285363a92fb62e",
+        "executionId": "3edcfedc-0e0f-4399-b596-fc94ef87c7c7",
+        "attemptId": "6d7525a4-b597-4360-b0af-51e14f40b6fc",
+        "name": "TC-TKT-001: Book a trip in Tickets page",
+        "status": "passed",
+        "duration": 2936,
+        "start": 1797400412618,
+        "stop": 1797400415554,
+        "rawStatus": "passed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-3",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-4a3cb07088cf93c68759",
+        "executionId": "f1cdba7f-0584-4511-b215-3e89eaf42077",
+        "attemptId": "1153f012-8bf7-4d1b-be48-8dc8e7523123",
+        "name": "TC-TKT-002: Book return trip in tickets page - blocked without ticket data",
+        "status": "failed",
+        "duration": 7444,
+        "start": 1797400413750,
+        "stop": 1797400421194,
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Book Return Trip' }).first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('button', { name: 'Book Return Trip' }).first() with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Book Return Trip' }).first()\n",
+        "trace": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('button', { name: 'Book Return Trip' }).first()\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('button', { name: 'Book Return Trip' }).first() with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Book Return Trip' }).first()\n\n    at C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js:116:82",
+        "snippet": "  114 |     await expect(page.getByText('No tickets yet')).toBeVisible();\n  115 |     await page.getByRole('tab', { name: 'Past' }).click();\n> 116 |     await expect(page.getByRole('button', { name: 'Book Return Trip' }).first()).toBeVisible();\n      |                                                                                  ^\n  117 |     await page.getByRole('button', { name: 'Book Return Trip' }).first().click();\n  118 |\n  119 |     await expect(page.getByRole('button', { name: 'Continue' })).toBeVisible();",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-1",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [
+          {
+            "attachmentId": "a2f5897a-3326-48af-b1fa-f28d081ea583",
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\test-results\\tests-tripket_ph-Tripket-P-f7909-blocked-without-ticket-data-chromium\\error-context.md"
+          }
+        ],
+        "stdout": [],
+        "stderr": []
+      },
+      {
+        "testId": "e60b5187e9df00a85dac-074d88717ffa369970aa",
+        "executionId": "299be570-2a58-4ecd-b937-28c7c0c12e71",
+        "attemptId": "e8773790-237a-431c-a780-fdab61d62dcb",
+        "name": "TC-TKT-003: Rebook cancelled tickets - blocked without cancelled ticket data",
+        "status": "failed",
+        "duration": 6498,
+        "start": 1797400415563,
+        "stop": 1797400422061,
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('tab', { name: 'Cancelled' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('tab', { name: 'Cancelled' }) with timeout 5000ms\n  - waiting for getByRole('tab', { name: 'Cancelled' })\n",
+        "trace": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('tab', { name: 'Cancelled' })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('tab', { name: 'Cancelled' }) with timeout 5000ms\n  - waiting for getByRole('tab', { name: 'Cancelled' })\n\n    at C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js:128:32",
+        "snippet": "  126 |\n  127 |     const cancelledTab = page.getByRole('tab', { name: 'Cancelled' });\n> 128 |     await expect(cancelledTab).toBeVisible();\n      |                                ^\n  129 |     await cancelledTab.click();\n  130 |     // await expect(page.getByText('No tickets yet')).toBeVisible();\n  131 |     await page.getByRole('button', { name: 'Rebook' }).first().click();",
+        "rawStatus": "failed",
+        "tags": [],
+        "type": "e2e",
+        "filePath": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\tests\\tripket_ph.spec.js",
+        "retries": 0,
+        "threadId": "worker-3",
+        "flaky": false,
+        "steps": [],
+        "suite": [
+          "chromium",
+          "tests\\tripket_ph.spec.js",
+          "Tripket PH manual test cases"
+        ],
+        "attachments": [
+          {
+            "attachmentId": "6eb5b9d9-bba5-4b95-b2a3-34ab7d05349e",
+            "name": "error-context",
+            "contentType": "text/markdown",
+            "path": "C:\\Users\\Edward\\Elmer\\Side Project\\CICD\\test-results\\tests-tripket_ph-Tripket-P-98005-thout-cancelled-ticket-data-chromium\\error-context.md"
+          }
+        ],
+        "stdout": [],
+        "stderr": []
+      }
+    ],
+    "environment": {
+      "appName": "Tripket PH",
+      "testEnvironment": "staging"
+    }
+  }
+}
