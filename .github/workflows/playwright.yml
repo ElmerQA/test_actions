@@ -19,6 +19,17 @@ jobs:
       run: npx playwright install --with-deps
     - name: Run Playwright tests
       run: npx playwright test
+      
+    - name: Publish CTRF Report
+      uses: ctrf-io/github-test-reporter@v1
+      if: always()
+      with:
+        report-path: './ctrf/ctrf-report.json'
+        summary-report: true
+        failed-report: true
+        flaky-report: true
+        slowest-report: true
+
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:

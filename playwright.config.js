@@ -2,6 +2,7 @@
 import { defineConfig, devices } from '@playwright/test';
 import path from 'node:path';
 
+
 const authFile = path.resolve(__dirname, 'playwright/.auth/tripket-user.json');
 
 /**
@@ -28,7 +29,16 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: [['html', { open: 'never' }]],
+  // reporter: [['html', { open: 'never' }]],
+  reporter: [
+    ['list'],
+    ['playwright-ctrf-json-reporter', {
+      outputDir: './ctrf',
+      outputFile: 'ctrf-report.json',
+      appName: 'Tripket PH',
+      testEnvironment: 'staging'
+    }]
+  ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
